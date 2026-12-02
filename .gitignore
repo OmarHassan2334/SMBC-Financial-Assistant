@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# envionment variables
+.env
+
+# local vector database
+qdrant_db/
+
+# source PDFs (link to them in the README instead)
+*.pdf
+
+# misc
+st
